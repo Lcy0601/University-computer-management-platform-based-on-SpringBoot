@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yb.dao.CanceldevicereservationDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.yb.entity.CanceldevicereservationEntity" id="canceldevicereservationMap">
+        <result property="reservationnumber" column="reservationnumber"/>
+        <result property="equipmentnumber" column="equipmentnumber"/>
+        <result property="devicename" column="devicename"/>
+        <result property="equipmentclassification" column="equipmentclassification"/>
+        <result property="department" column="department"/>
+        <result property="quantity" column="quantity"/>
+        <result property="cover" column="cover"/>
+        <result property="model" column="model"/>
+        <result property="borrowtime" column="borrowtime"/>
+        <result property="studentid" column="studentid"/>
+        <result property="studentname" column="studentname"/>
+        <result property="mobilephonenumber" column="mobilephonenumber"/>
+        <result property="cancelthedescription" column="cancelthedescription"/>
+        <result property="sfsh" column="sfsh"/>
+        <result property="shhf" column="shhf"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.yb.entity.vo.CanceldevicereservationVO" >
+		SELECT * FROM canceldevicereservation  canceldevicereservation         
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.yb.entity.vo.CanceldevicereservationVO" >
+		SELECT  canceldevicereservation.* FROM canceldevicereservation  canceldevicereservation 	
+ 		<where>${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.yb.entity.view.CanceldevicereservationView" >
+
+		SELECT  canceldevicereservation.* FROM canceldevicereservation  canceldevicereservation 	        
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.yb.entity.view.CanceldevicereservationView" >
+		SELECT * FROM canceldevicereservation  canceldevicereservation <where>${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>

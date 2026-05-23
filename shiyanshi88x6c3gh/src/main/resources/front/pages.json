@@ -1,0 +1,763 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Home"
+			}
+		},
+		{
+			"path": "pages/login/login",
+			"style": {
+				"navigationBarBackgroundColor": "#379699",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Sign in"
+			}
+		},
+		{
+			"path": "pages/register/register",
+			"style": {
+				"navigationBarBackgroundColor": "#379699",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Register"
+			}
+		},
+		{
+			"path": "pages/forget/forget",
+			"style": {
+				"navigationBarBackgroundColor": "#379699",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Forgot password"
+			}
+		},
+		{
+			"path": "pages/center/center",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Profile"
+			}
+		},
+		{
+			"path": "pages/user-info/user-info",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "User profile"
+			}
+		},
+		{
+			"path": "pages/chat/chat",
+			"style": {
+				"navigationBarTitleText": "AI assistant"
+			}
+		},
+		{
+			"path": "pages/news-detail/news-detail",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Announcement detail"
+			}
+		},
+		{
+			"path": "pages/student/list",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Students"
+			}
+		},
+		{
+			"path": "pages/student/add-or-update",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Students"
+			}
+		},
+		{
+			"path": "pages/student/detail",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Students"
+			}
+		},
+		{
+			"path": "pages/teacher/list",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Teachers"
+			}
+		},
+		{
+			"path": "pages/teacher/add-or-update",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Teachers"
+			}
+		},
+		{
+			"path": "pages/teacher/detail",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Teachers"
+			}
+		},
+		{
+			"path": "pages/department/list",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Departments"
+			}
+		},
+		{
+			"path": "pages/department/add-or-update",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Departments"
+			}
+		},
+		{
+			"path": "pages/department/detail",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Departments"
+			}
+		},
+		{
+			"path": "pages/equipmentclassification/list",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Equipment categories"
+			}
+		},
+		{
+			"path": "pages/equipmentclassification/add-or-update",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Equipment categories"
+			}
+		},
+		{
+			"path": "pages/equipmentclassification/detail",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Equipment categories"
+			}
+		},
+		{
+			"path": "pages/experimentalequipment/list",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Experimental equipment"
+			}
+		},
+		{
+			"path": "pages/experimentalequipment/add-or-update",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Experimental equipment"
+			}
+		},
+		{
+			"path": "pages/experimentalequipment/detail",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Experimental equipment"
+			}
+		},
+		{
+			"path": "pages/equipmentreservation/list",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Equipment reservation"
+			}
+		},
+		{
+			"path": "pages/equipmentreservation/add-or-update",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Equipment reservation"
+			}
+		},
+		{
+			"path": "pages/equipmentreservation/detail",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Equipment reservation"
+			}
+		},
+		{
+			"path": "pages/equipmentreturn/list",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Equipment return"
+			}
+		},
+		{
+			"path": "pages/equipmentreturn/add-or-update",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Equipment return"
+			}
+		},
+		{
+			"path": "pages/equipmentreturn/detail",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Equipment return"
+			}
+		},
+		{
+			"path": "pages/scrapapplication/list",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Scrap application"
+			}
+		},
+		{
+			"path": "pages/scrapapplication/add-or-update",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Scrap application"
+			}
+		},
+		{
+			"path": "pages/scrapapplication/detail",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Scrap application"
+			}
+		},
+		{
+			"path": "pages/maintenancerecord/list",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Maintenance records"
+			}
+		},
+		{
+			"path": "pages/maintenancerecord/add-or-update",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Maintenance records"
+			}
+		},
+		{
+			"path": "pages/maintenancerecord/detail",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Maintenance records"
+			}
+		},
+		{
+			"path": "pages/canceldevicereservation/list",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Cancel equipment reservation"
+			}
+		},
+		{
+			"path": "pages/canceldevicereservation/add-or-update",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Cancel equipment reservation"
+			}
+		},
+		{
+			"path": "pages/canceldevicereservation/detail",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Cancel equipment reservation"
+			}
+		},
+		{
+			"path": "pages/equipmentusagereport/list",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Equipment usage report"
+			}
+		},
+		{
+			"path": "pages/equipmentusagereport/add-or-update",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Equipment usage report"
+			}
+		},
+		{
+			"path": "pages/equipmentusagereport/detail",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Equipment usage report"
+			}
+		},
+		{
+			"path": "pages/laboratory/list",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Laboratory"
+			}
+		},
+		{
+			"path": "pages/laboratory/add-or-update",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Laboratory"
+			}
+		},
+		{
+			"path": "pages/laboratory/detail",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Laboratory"
+			}
+		},
+		{
+			"path": "pages/labreservation/list",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Lab reservation"
+			}
+		},
+		{
+			"path": "pages/labreservation/add-or-update",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Lab reservation"
+			}
+		},
+		{
+			"path": "pages/labreservation/detail",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Lab reservation"
+			}
+		},
+		{
+			"path": "pages/laboratorysignin/list",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Lab check-in"
+			}
+		},
+		{
+			"path": "pages/laboratorysignin/add-or-update",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Lab check-in"
+			}
+		},
+		{
+			"path": "pages/laboratorysignin/detail",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Lab check-in"
+			}
+		},
+		{
+			"path": "pages/cancellaboratoryreservation/list",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Cancel lab reservation"
+			}
+		},
+		{
+			"path": "pages/cancellaboratoryreservation/add-or-update",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Cancel lab reservation"
+			}
+		},
+		{
+			"path": "pages/cancellaboratoryreservation/detail",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Cancel lab reservation"
+			}
+		},
+		{
+			"path": "pages/laboratoryevaluation/list",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Lab evaluation"
+			}
+		},
+		{
+			"path": "pages/laboratoryevaluation/add-or-update",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Lab evaluation"
+			}
+		},
+		{
+			"path": "pages/laboratoryevaluation/detail",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Lab evaluation"
+			}
+		},
+		{
+			"path": "pages/potentialsafetyhazard/list",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Safety hazards"
+			}
+		},
+		{
+			"path": "pages/potentialsafetyhazard/add-or-update",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Safety hazards"
+			}
+		},
+		{
+			"path": "pages/potentialsafetyhazard/detail",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Safety hazards"
+			}
+		},
+		{
+			"path": "pages/hiddendangerhandling/list",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Hazard handling"
+			}
+		},
+		{
+			"path": "pages/hiddendangerhandling/add-or-update",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Hazard handling"
+			}
+		},
+		{
+			"path": "pages/hiddendangerhandling/detail",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Hazard handling"
+			}
+		},
+		{
+			"path": "pages/inspectionrecord/list",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Inspection records"
+			}
+		},
+		{
+			"path": "pages/inspectionrecord/add-or-update",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Inspection records"
+			}
+		},
+		{
+			"path": "pages/inspectionrecord/detail",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Inspection records"
+			}
+		},
+		{
+			"path": "pages/experimentalguide/list",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Experimental guide"
+			}
+		},
+		{
+			"path": "pages/experimentalguide/add-or-update",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Experimental guide"
+			}
+		},
+		{
+			"path": "pages/experimentalguide/detail",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Experimental guide"
+			}
+		},
+		{
+			"path": "pages/news/list",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Announcements"
+			}
+		},
+		{
+			"path": "pages/news/add-or-update",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Announcements"
+			}
+		},
+		{
+			"path": "pages/chathelper/list",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Chat assistant"
+			}
+		},
+		{
+			"path": "pages/chathelper/add-or-update",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Chat assistant"
+			}
+		},
+		{
+			"path": "pages/chathelper/detail",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Chat assistant"
+			}
+		},
+		{
+			"path": "pages/syslog/list",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "System log"
+			}
+		},
+		{
+			"path": "pages/syslog/add-or-update",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "System log"
+			}
+		},
+		{
+			"path": "pages/syslog/detail",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "System log"
+			}
+		},
+		{
+			"path": "pages/popupremind/list",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Popup reminders"
+			}
+		},
+		{
+			"path": "pages/popupremind/add-or-update",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Popup reminders"
+			}
+		},
+		{
+			"path": "pages/popupremind/detail",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Popup reminders"
+			}
+		},
+		{
+			"path": "pages/storeup/list",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Favorites"
+			}
+		},
+		{
+			"path": "pages/storeup/add-or-update",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Favorites"
+			}
+		},
+		{
+			"path": "pages/storeup/detail",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Favorites"
+			}
+		},
+		{
+			"path": "pages/users/list",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Administrators"
+			}
+		},
+		{
+			"path": "pages/users/add-or-update",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Administrators"
+			}
+		},
+		{
+			"path": "pages/users/detail",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Administrators"
+			}
+		},
+		{
+			"path": "pages/discusslaboratory/list",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Laboratory"
+			}
+		},
+		{
+			"path": "pages/discusslaboratory/add-or-update",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Laboratory"
+			}
+		},
+		{
+			"path": "pages/discusslaboratory/detail",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Laboratory"
+			}
+		},
+		{
+			"path": "pages/discussexperimentalguide/list",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Experimental guide"
+			}
+		},
+		{
+			"path": "pages/discussexperimentalguide/add-or-update",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Experimental guide"
+			}
+		},
+		{
+			"path": "pages/discussexperimentalguide/detail",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white",
+				"navigationBarTitleText": "Experimental guide"
+			}
+		},
+		{
+			"path": "common/linkOthers/linkOthers",
+			"style": {
+				"navigationBarBackgroundColor": "#298284",
+				"navigationBarTextStyle": "white"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "Open Computer Lab Management Platform",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"tabBar": {
+		"color": "#D5D3D3",
+		"selectedColor": "#FFFFFF",
+		"borderStyle": "white",
+		"backgroundColor": "#298284",
+		"list": [
+			{
+				"pagePath": "pages/index/index",
+				"iconPath": "static/tabs/index.png",
+				"selectedIconPath": "static/tabs/index1.png",
+				"text": "Home"
+			},
+			{
+				"pagePath": "pages/center/center",
+				"iconPath": "static/tabs/mine.png",
+				"selectedIconPath": "static/tabs/mine1.png",
+				"text": "Profile"
+			}
+		]
+	}
+}

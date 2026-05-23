@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yb.dao.EquipmentusagereportDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.yb.entity.EquipmentusagereportEntity" id="equipmentusagereportMap">
+        <result property="reservationnumber" column="reservationnumber"/>
+        <result property="equipmentnumber" column="equipmentnumber"/>
+        <result property="devicename" column="devicename"/>
+        <result property="equipmentclassification" column="equipmentclassification"/>
+        <result property="department" column="department"/>
+        <result property="cover" column="cover"/>
+        <result property="model" column="model"/>
+        <result property="reportingtime" column="reportingtime"/>
+        <result property="studentid" column="studentid"/>
+        <result property="studentname" column="studentname"/>
+        <result property="mobilephonenumber" column="mobilephonenumber"/>
+        <result property="usag" column="usag"/>
+        <result property="wearandtearfeedback" column="wearandtearfeedback"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.yb.entity.vo.EquipmentusagereportVO" >
+		SELECT * FROM equipmentusagereport  equipmentusagereport         
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.yb.entity.vo.EquipmentusagereportVO" >
+		SELECT  equipmentusagereport.* FROM equipmentusagereport  equipmentusagereport 	
+ 		<where>${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.yb.entity.view.EquipmentusagereportView" >
+
+		SELECT  equipmentusagereport.* FROM equipmentusagereport  equipmentusagereport 	        
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.yb.entity.view.EquipmentusagereportView" >
+		SELECT * FROM equipmentusagereport  equipmentusagereport <where>${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>

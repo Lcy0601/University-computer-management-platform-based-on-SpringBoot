@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yb.dao.PotentialsafetyhazardDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.yb.entity.PotentialsafetyhazardEntity" id="potentialsafetyhazardMap">
+        <result property="reservationnumber" column="reservationnumber"/>
+        <result property="num" column="num"/>
+        <result property="laboratoryname" column="laboratoryname"/>
+        <result property="laboratorytype" column="laboratorytype"/>
+        <result property="department" column="department"/>
+        <result property="laboratorylocation" column="laboratorylocation"/>
+        <result property="studentid" column="studentid"/>
+        <result property="studentname" column="studentname"/>
+        <result property="mobilephonenumber" column="mobilephonenumber"/>
+        <result property="appointmentdate" column="appointmentdate"/>
+        <result property="reportingtime" column="reportingtime"/>
+        <result property="potentialsafetyhazard" column="potentialsafetyhazard"/>
+        <result property="reallifephoto" column="reallifephoto"/>
+        <result property="shhf" column="shhf"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.yb.entity.vo.PotentialsafetyhazardVO" >
+		SELECT * FROM potentialsafetyhazard  potentialsafetyhazard         
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.yb.entity.vo.PotentialsafetyhazardVO" >
+		SELECT  potentialsafetyhazard.* FROM potentialsafetyhazard  potentialsafetyhazard 	
+ 		<where>${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.yb.entity.view.PotentialsafetyhazardView" >
+
+		SELECT  potentialsafetyhazard.* FROM potentialsafetyhazard  potentialsafetyhazard 	        
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.yb.entity.view.PotentialsafetyhazardView" >
+		SELECT * FROM potentialsafetyhazard  potentialsafetyhazard <where>${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>

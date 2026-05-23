@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yb.dao.InspectionrecordDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.yb.entity.InspectionrecordEntity" id="inspectionrecordMap">
+        <result property="num" column="num"/>
+        <result property="laboratoryname" column="laboratoryname"/>
+        <result property="laboratorytype" column="laboratorytype"/>
+        <result property="department" column="department"/>
+        <result property="laboratorylocation" column="laboratorylocation"/>
+        <result property="instrumentconfiguration" column="instrumentconfiguration"/>
+        <result property="onsitephotos" column="onsitephotos"/>
+        <result property="inspectionproject" column="inspectionproject"/>
+        <result property="inspectiontime" column="inspectiontime"/>
+        <result property="inspectionrecord" column="inspectionrecord"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.yb.entity.vo.InspectionrecordVO" >
+		SELECT * FROM inspectionrecord  inspectionrecord         
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.yb.entity.vo.InspectionrecordVO" >
+		SELECT  inspectionrecord.* FROM inspectionrecord  inspectionrecord 	
+ 		<where>${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.yb.entity.view.InspectionrecordView" >
+
+		SELECT  inspectionrecord.* FROM inspectionrecord  inspectionrecord 	        
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.yb.entity.view.InspectionrecordView" >
+		SELECT * FROM inspectionrecord  inspectionrecord <where>${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>

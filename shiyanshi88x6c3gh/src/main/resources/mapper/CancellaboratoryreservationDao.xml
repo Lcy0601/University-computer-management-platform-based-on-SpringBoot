@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yb.dao.CancellaboratoryreservationDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.yb.entity.CancellaboratoryreservationEntity" id="cancellaboratoryreservationMap">
+        <result property="num" column="num"/>
+        <result property="reservationnumber" column="reservationnumber"/>
+        <result property="laboratoryname" column="laboratoryname"/>
+        <result property="laboratorytype" column="laboratorytype"/>
+        <result property="picture" column="picture"/>
+        <result property="department" column="department"/>
+        <result property="laboratorylocation" column="laboratorylocation"/>
+        <result property="studentid" column="studentid"/>
+        <result property="studentname" column="studentname"/>
+        <result property="mobilephonenumber" column="mobilephonenumber"/>
+        <result property="purpose" column="purpose"/>
+        <result property="appointmentdate" column="appointmentdate"/>
+        <result property="timeperiod" column="timeperiod"/>
+        <result property="canceltime" column="canceltime"/>
+        <result property="cancelremarks" column="cancelremarks"/>
+        <result property="sfsh" column="sfsh"/>
+        <result property="shhf" column="shhf"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.yb.entity.vo.CancellaboratoryreservationVO" >
+		SELECT * FROM cancellaboratoryreservation  cancellaboratoryreservation         
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.yb.entity.vo.CancellaboratoryreservationVO" >
+		SELECT  cancellaboratoryreservation.* FROM cancellaboratoryreservation  cancellaboratoryreservation 	
+ 		<where>${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.yb.entity.view.CancellaboratoryreservationView" >
+
+		SELECT  cancellaboratoryreservation.* FROM cancellaboratoryreservation  cancellaboratoryreservation 	        
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.yb.entity.view.CancellaboratoryreservationView" >
+		SELECT * FROM cancellaboratoryreservation  cancellaboratoryreservation <where>${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>
