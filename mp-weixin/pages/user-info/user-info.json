@@ -1,0 +1,9 @@
+{
+  "navigationBarBackgroundColor": "#298284",
+  "navigationBarTextStyle": "white",
+  "navigationBarTitleText": "User profile",
+  "usingComponents": {
+    "multiple-select": "/components/momo-multipleSelect/momo-multipleSelect",
+    "xia-editor": "/components/xia-editor/xia-editor"
+  }
+}
