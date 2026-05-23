@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yb.dao.MaintenancerecordDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.yb.entity.MaintenancerecordEntity" id="maintenancerecordMap">
+        <result property="maintenancenumber" column="maintenancenumber"/>
+        <result property="equipmentnumber" column="equipmentnumber"/>
+        <result property="devicename" column="devicename"/>
+        <result property="equipmentclassification" column="equipmentclassification"/>
+        <result property="model" column="model"/>
+        <result property="cover" column="cover"/>
+        <result property="maintenancetime" column="maintenancetime"/>
+        <result property="maintenancerecord" column="maintenancerecord"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.yb.entity.vo.MaintenancerecordVO" >
+		SELECT * FROM maintenancerecord  maintenancerecord         
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.yb.entity.vo.MaintenancerecordVO" >
+		SELECT  maintenancerecord.* FROM maintenancerecord  maintenancerecord 	
+ 		<where>${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.yb.entity.view.MaintenancerecordView" >
+
+		SELECT  maintenancerecord.* FROM maintenancerecord  maintenancerecord 	        
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.yb.entity.view.MaintenancerecordView" >
+		SELECT * FROM maintenancerecord  maintenancerecord <where>${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>

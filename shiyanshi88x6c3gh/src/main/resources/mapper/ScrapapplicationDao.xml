@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yb.dao.ScrapapplicationDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.yb.entity.ScrapapplicationEntity" id="scrapapplicationMap">
+        <result property="scrapnumber" column="scrapnumber"/>
+        <result property="equipmentnumber" column="equipmentnumber"/>
+        <result property="devicename" column="devicename"/>
+        <result property="quantity" column="quantity"/>
+        <result property="equipmentclassification" column="equipmentclassification"/>
+        <result property="model" column="model"/>
+        <result property="cover" column="cover"/>
+        <result property="scraptime" column="scraptime"/>
+        <result property="scrapdescription" column="scrapdescription"/>
+        <result property="teacheraccount" column="teacheraccount"/>
+        <result property="studentid" column="studentid"/>
+        <result property="sfsh" column="sfsh"/>
+        <result property="shhf" column="shhf"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.yb.entity.vo.ScrapapplicationVO" >
+		SELECT * FROM scrapapplication  scrapapplication         
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.yb.entity.vo.ScrapapplicationVO" >
+		SELECT  scrapapplication.* FROM scrapapplication  scrapapplication 	
+ 		<where>${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.yb.entity.view.ScrapapplicationView" >
+
+		SELECT  scrapapplication.* FROM scrapapplication  scrapapplication 	        
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.yb.entity.view.ScrapapplicationView" >
+		SELECT * FROM scrapapplication  scrapapplication <where>${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>

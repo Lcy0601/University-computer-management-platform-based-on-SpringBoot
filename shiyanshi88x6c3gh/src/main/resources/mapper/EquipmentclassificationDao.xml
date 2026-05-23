@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yb.dao.EquipmentclassificationDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.yb.entity.EquipmentclassificationEntity" id="equipmentclassificationMap">
+        <result property="equipmentclassification" column="equipmentclassification"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.yb.entity.vo.EquipmentclassificationVO" >
+		SELECT * FROM equipmentclassification  equipmentclassification         
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.yb.entity.vo.EquipmentclassificationVO" >
+		SELECT  equipmentclassification.* FROM equipmentclassification  equipmentclassification 	
+ 		<where>${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.yb.entity.view.EquipmentclassificationView" >
+
+		SELECT  equipmentclassification.* FROM equipmentclassification  equipmentclassification 	        
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.yb.entity.view.EquipmentclassificationView" >
+		SELECT * FROM equipmentclassification  equipmentclassification <where>${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>

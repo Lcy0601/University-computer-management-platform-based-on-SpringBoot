@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yb.dao.LaboratoryDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.yb.entity.LaboratoryEntity" id="laboratoryMap">
+        <result property="num" column="num"/>
+        <result property="laboratoryname" column="laboratoryname"/>
+        <result property="laboratorytype" column="laboratorytype"/>
+        <result property="picture" column="picture"/>
+        <result property="laboratorylocation" column="laboratorylocation"/>
+        <result property="instrumentconfiguration" column="instrumentconfiguration"/>
+        <result property="capacity" column="capacity"/>
+        <result property="reduciblenum" column="reduciblenum"/>
+        <result property="openinghours" column="openinghours"/>
+        <result property="appointmentrules" column="appointmentrules"/>
+        <result property="environmentintroduction" column="environmentintroduction"/>
+        <result property="discussnum" column="discussnum"/>
+        <result property="totalscore" column="totalscore"/>
+        <result property="storeupnum" column="storeupnum"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.yb.entity.vo.LaboratoryVO" >
+		SELECT * FROM laboratory  laboratory         
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.yb.entity.vo.LaboratoryVO" >
+		SELECT  laboratory.* FROM laboratory  laboratory 	
+ 		<where>${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.yb.entity.view.LaboratoryView" >
+
+		SELECT  laboratory.* FROM laboratory  laboratory 	        
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.yb.entity.view.LaboratoryView" >
+		SELECT * FROM laboratory  laboratory <where>${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>
